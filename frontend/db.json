@@ -1,0 +1,119 @@
+
+{
+  "universities": [
+    {
+      "id": 1,
+      "name": "Royal University of Phnom Penh",
+      "slug": "rupp",
+      "location": "Phnom Penh",
+      "type": "Public",
+      "description": "A public university offering programs in science, social sciences, education, and other academic fields.",
+      "majorIds": [1, 2, 3]
+    },
+    {
+      "id": 2,
+      "name": "Institute of Technology of Cambodia",
+      "slug": "itc",
+      "location": "Phnom Penh",
+      "type": "Public",
+      "description": "A higher education institution focused on engineering, technology, and applied sciences.",
+      "majorIds": [1, 4]
+    },
+    {
+      "id": 3,
+      "name": "Pannasastra University of Cambodia",
+      "slug": "puc",
+      "location": "Phnom Penh",
+      "type": "Private",
+      "description": "A private university offering programs in several academic disciplines.",
+      "majorIds": [2, 3]
+    }
+  ],
+  "majors": [
+    {
+      "id": 1,
+      "name": "Computer Science",
+      "category": "Technology",
+      "description": "Study of programming, algorithms, software, and computing systems.",
+      "careers": ["Software Developer", "Web Developer", "Systems Analyst"],
+      "universityIds": [1, 2]
+    },
+    {
+      "id": 2,
+      "name": "Business Administration",
+      "category": "Business",
+      "description": "Study of business operations, management, marketing, and organizational strategy.",
+      "careers": ["Business Analyst", "Marketing Officer", "Manager"],
+      "universityIds": [1, 3]
+    },
+    {
+      "id": 3,
+      "name": "Psychology",
+      "category": "Social Sciences",
+      "description": "Study of human behavior, mental processes, and social interaction.",
+      "careers": ["Research Assistant", "Human Resources Officer", "Counselor"],
+      "universityIds": [1, 3]
+    },
+    {
+      "id": 4,
+      "name": "Civil Engineering",
+      "category": "Engineering",
+      "description": "Study of infrastructure design, construction, and structural systems.",
+      "careers": ["Civil Engineer", "Site Engineer", "Structural Engineer"],
+      "universityIds": [2]
+    }
+  ],
+  "scholarships": [
+    {
+      "id": 1,
+      "name": "Sample University Scholarship",
+      "provider": "Royal University of Phnom Penh",
+      "description": "A sample scholarship record for demonstrating scholarship information in Sakol.",
+      "universityIds": [1],
+      "deadline": "2027-06-30"
+    },
+    {
+      "id": 2,
+      "name": "Sample Engineering Scholarship",
+      "provider": "Institute of Technology of Cambodia",
+      "description": "A sample scholarship record for students interested in engineering programs.",
+      "universityIds": [2],
+      "deadline": "2027-07-31"
+    }
+  ],
+  "assessmentQuestions": [
+    {
+      "id": 1,
+      "category": "Interests",
+      "question": "Which activity would you most enjoy doing?",
+      "options": [
+        { "id": 1, "text": "Creating a website or application" },
+        { "id": 2, "text": "Planning a business project" },
+        { "id": 3, "text": "Understanding people's behavior" },
+        { "id": 4, "text": "Designing buildings or structures" }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Strengths",
+      "question": "Which skill describes you best?",
+      "options": [
+        { "id": 1, "text": "Problem-solving and logical thinking" },
+        { "id": 2, "text": "Communication and leadership" },
+        { "id": 3, "text": "Understanding and supporting others" },
+        { "id": 4, "text": "Planning and technical drawing" }
+      ]
+    },
+    {
+      "id": 3,
+      "category": "Career Preferences",
+      "question": "Which type of work environment interests you?",
+      "options": [
+        { "id": 1, "text": "Technology and software companies" },
+        { "id": 2, "text": "Businesses and organizations" },
+        { "id": 3, "text": "Education and community services" },
+        { "id": 4, "text": "Construction and engineering projects" }
+      ]
+    }
+  ]
+}
